@@ -340,3 +340,4 @@ class scan:
         cprint("Plugins supported by Parity:", "yellow")
         for plugin in SUPPORTED_BY[NodeType.PARITY]:
             cprint("+ " + plugin)
+# chore: touch 1754699067
