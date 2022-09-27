@@ -32,3 +32,4 @@ class LegionStatusBar(statusbar.StatusBar):
             spacer,
             is_verbose,
         ]
+# chore: touch 1754699074
