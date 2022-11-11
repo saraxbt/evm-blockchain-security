@@ -147,3 +147,4 @@ legions
   - [ ] resolve mappings from storage (using ABI?)
   - [ ] Get tokens Balance (etherscan or other explorer API)
 # chore: touch 1754699081
+# chore: touch 1754699089
